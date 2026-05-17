@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RealScoreboard - Info</title>
+    <style>
+        body { font-family: sans-serif; background-color: #121212; color: #e0e0e0; padding: 20px; }
+        .btn-volver { display: inline-block; padding: 10px 15px; background-color: #333; color: #fff; text-decoration: none; border-radius: 5px; margin-bottom: 20px; }
+        .btn-volver:hover { background-color: #444; }
+        h1 { color: #4CAF50; }
+        table { width: 100%; border-collapse: collapse; margin-top: 20px; background-color: #1e1e1e; }
+        th, td { padding: 12px; text-align: left; border-bottom: 1px solid #333; }
+        th { background-color: #4CAF50; color: white; }
+    </style>
+</head>
+<body>
+
+    <a href="index.html" class="btn-volver">← Volver a la lista</a>
+
+    <h1>📊 Plugin: RealScoreboard</h1>
+    <p>Este plugin añade una tabla ordenada en el lado derecho de la pantalla que muestra el dinero, los jugadores online, tu rango y más estadísticas del servidor.</p>
+
+    <h2>Comandos Principales</h2>
+    <table>
+        <tr>
+            <th>Comando</th>
+            <th>Descripción</th>
+        </tr>
+        <tr>
+            <td><code>/sb toggle</code></td>
+            <td>Activa o desactiva la tabla de tu pantalla por si te molesta de forma individual.</td>
+        </tr>
+        <tr>
+            <td><code>/sb reload</code></td>
+            <td>(Solo Admins) Recarga la configuración del plugin.</td>
+        </tr>
+    </table>
+
+    <p><i>Nota: Este plugin funciona de forma automática, por lo que los usuarios comunes casi no necesitan usar comandos.</i></p>
+
+</body>
+</html>
